@@ -13,7 +13,16 @@ Add the package to a managed Zengy project:
 
 Source: <https://github.com/zengyengine/gameplay-tags>, release `v0.1.0`, built for Zengy SDK 0.3.0.
 
-Registry installation (`zengy add gameplay-tags`) is available once the official catalog includes this release.
+Add the release as a Zig dependency in your `build.zig.zon`:
+
+```zig
+.gameplay_tags = .{
+    .url = "https://github.com/zengyengine/gameplay-tags/archive/d9e0eb97312d9c3fc6cf0466539203dc67b2c48f.tar.gz",
+    .hash = "gameplay_tags-0.1.0-cWqrsu_mAACms3bq0mvyb0HXHocfQAkPNtCJdxr0fque",
+},
+```
+
+This package is not in the official registry catalog, so `zengy add gameplay-tags` does not find it by name.
 The package's `build.zig.zon` pins the SDK by URL and hash; do not change that pin in a consumer.
 
 ## Concepts
