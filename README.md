@@ -9,9 +9,7 @@ event flushing.
 
 ## Install
 
-Add the package to a managed Zengy project:
-
-Source: <https://github.com/zengyengine/gameplay-tags>, release `v0.1.0`, built for Zengy SDK 0.3.0.
+Source: <https://github.com/zengyengine/gameplay-tags>, release `v0.1.0`. It is built against the Zengy SDK 0.3.0 archive pinned in `build.zig.zon` (commit `1d3eb33`).
 
 Add it to a managed Zengy project with the CLI. The CLI pins the release commit, records it in the project lock, and generates its composition:
 
