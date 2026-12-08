@@ -11,14 +11,10 @@ event flushing.
 
 Add the package to a managed Zengy project:
 
-```sh
-zengy add ../../packages/gameplay-tags   # local path, relative to the project
-```
-
 Source: <https://github.com/zengyengine/gameplay-tags>, release `v0.1.0`, built for Zengy SDK 0.3.0.
-Its `build.zig.zon` pins the SDK by URL and hash; do not change the pin in a consumer. Registry
-installation appears once the official catalog includes this release. Until then, add it from a local
-checkout.
+
+Registry installation (`zengy add gameplay-tags`) is available once the official catalog includes this release.
+The package's `build.zig.zon` pins the SDK by URL and hash; do not change that pin in a consumer.
 
 ## Concepts
 
